@@ -288,6 +288,14 @@ Related papers:
 You need [Docker](https://docs.docker.com/get-docker/). Building the image needs an internet connection. Running it does not.
 
 ```bash
+git clone https://github.com/mzargham/slim-frosty.git
+```
+
+```bash
+cd slim-frosty
+```
+
+```bash
 docker build -t slim-frosty .
 ```
 
