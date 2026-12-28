@@ -273,6 +273,16 @@ Related repositories from the years between:
   language models draft wiki articles on frontier knowledge, then check them against Wikipedia's style guides before
   people review them. It led directly to [Wikius Omnipedia](https://github.com/wikius/omnipedia).
 
+Related papers:
+
+- M. Zargham and J. Shorish, "Generalized Dynamical Systems Part I: Foundations", WU Vienna working paper, 2022.
+  [doi:10.57938/e8d456ea-d975-4111-ac41-052ce73cb0cc](https://doi.org/10.57938/e8d456ea-d975-4111-ac41-052ce73cb0cc)
+- M. Zargham, "Formalizing Document Assurance: A Topological Framework for Verification, Validation, and Human
+  Accountability", *INCOSE International Symposium* 36(1), 1501–1514, 2026.
+  [doi:10.1002/iis2.70203](https://doi.org/10.1002/iis2.70203)
+- J. K. Hollek, M. Zargham and M. Kumar, "Ontology-Based Contextual AI Evaluations (OB-CAIE) Methodology", preprint, 2026.
+  [arXiv:2610.00529](https://arxiv.org/abs/2610.00529)
+
 ## Quickstart
 
 You need [Docker](https://docs.docker.com/get-docker/). Building the image needs an internet connection. Running it does not.
