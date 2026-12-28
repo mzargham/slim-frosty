@@ -1,0 +1,5 @@
+/retrained/
+.ipynb_checkpoints/
+.DS_Store
+robert_frost.txt
+slim_shady.txt
