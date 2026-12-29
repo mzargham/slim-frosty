@@ -221,6 +221,13 @@ It stops if a hash does not match.
 | `robert_frost.txt` | `bafkreig62blf2cl4fnldftzfuczbwkwsdzqms2qbxzszidijk2g3qjac5q` |
 | `slim_shady.txt` | `bafybeidsbrxdpkuvgj4fg6y6eiuw4wcim7jt7rrvvf3fpbonqavo6in4l4` |
 
+### The license
+
+[GPL-3.0](LICENSE), inherited by choice from
+[cadCAD-Tutorials](https://github.com/cadCAD-org/cadCAD-Tutorials/blob/3a83942043e5e464662aafdbde7260e93a1a7199/LICENSE),
+where this was recovered from. It does not cover the poems and lyrics, or the lines from them that the performances
+recite.
+
 ## Restored and re-enacted
 
 Done in December 2026. The artifacts were restored. Then their use was re-enacted.

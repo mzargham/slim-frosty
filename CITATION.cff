@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: If you refer to this exhibit, please cite it as below.
+type: software
+title: "slim-frosty: a cadCAD model whose state is a text"
+abstract: >-
+  Robert Frost and Eminem, as two small LSTM language models, trade stanzas in a cadCAD model whose state is a text. Made
+  in 2019, lost in 2020, and recovered, restored and re-enacted in 2026 as a sealed museum exhibit: 18 designs, each
+  performed 20 times and scored, with a Docker image definition, a notebook, and the trained models.
+authors:
+  - family-names: Zargham
+    given-names: Michael
+    orcid: https://orcid.org/0000-0001-5279-690X
+  - family-names: Clark
+    given-names: Andrew
+keywords:
+  - cadCAD
+  - complex systems
+  - dynamical systems
+  - language models
+  - software preservation
+license: GPL-3.0-only
+repository-code: https://github.com/mzargham/slim-frosty
