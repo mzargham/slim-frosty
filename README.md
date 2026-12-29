@@ -267,8 +267,9 @@ Related repositories from the years between:
 - [Profbot](https://github.com/mzargham/profbot) (2023): language models sit an exam, and another model grades it.
 - [RolePlayer](https://github.com/mzargham/RolePlayer) (2023): a storytelling game for text-based agents, sketched as a
   dynamic game.
-- [Prompt crawling](https://github.com/DynamicalSystemsGroup/prompt-crawling-poc) (May 2024): the state is a graph of
-  facts, and a language model updates one neighborhood at a time. An unfinished proof of concept.
+- [Prompt crawling](https://github.com/DynamicalSystemsGroup/prompt-crawling-poc) (May 2024, restored and
+  re-enacted December 2026): the state is a graph, and a language model is the local update rule. Starting from one
+  video game, *Elden Ring*, the graph grows itself.
 - [Omnipedia demo](https://github.com/mzargham/wiki-demo) (July 2024), with [@metasj](https://github.com/metasj):
   language models draft wiki articles on frontier knowledge, then check them against Wikipedia's style guides before
   people review them. It led directly to [Wikius Omnipedia](https://github.com/wikius/omnipedia).
