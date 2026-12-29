@@ -279,6 +279,7 @@ Related repositories from the years between:
 - [Prompt crawling](https://github.com/DynamicalSystemsGroup/prompt-crawling-poc) (May 2024, restored and
   re-enacted December 2026): the state is a graph, and a language model is the local update rule. Starting from one
   video game, *Elden Ring*, the graph grows itself.
+  [doi:10.5281/zenodo.25734782](https://doi.org/10.5281/zenodo.25734782)
 - [Omnipedia demo](https://github.com/mzargham/wiki-demo) (July 2024), with [@metasj](https://github.com/metasj):
   language models draft wiki articles on frontier knowledge, then check them against Wikipedia's style guides before
   people review them. It led directly to [Wikius Omnipedia](https://github.com/wikius/omnipedia).
