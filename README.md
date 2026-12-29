@@ -3,6 +3,8 @@
 *A cadCAD model whose state is a text: Robert Frost and Eminem, as two small language models, trade stanzas*
 **[@mzargham](https://github.com/mzargham), with Andrew Clark ([@aclarkData](https://github.com/aclarkData)). 2019. Recovered, restored and re-enacted 2026.**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25734650.svg)](https://doi.org/10.5281/zenodo.25734650)
+
 > This is a museum exhibit. It is complete, sealed and not maintained. Please look, run it, and leave it as you found it.
 
 ## About the work
